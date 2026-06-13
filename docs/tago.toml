@@ -1,0 +1,10 @@
+title       = "fbsd"
+baseURL     = "https://freebsddocs-cli.tamnd.com/"
+description = "Browse FreeBSD documentation"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/freebsddocs-cli"
